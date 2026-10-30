@@ -57,6 +57,9 @@
     "task.allowAutomaticTasks": "on",
     "security.workspace.trust.untrustedFiles": "open",
     "editor.fontFamily": "'Cascadia Code PL', monospace",
+    "terminal.integrated.commandsToSkipShell": [
+        "python.execInTerminal"
+    ],
     "workbench.colorTheme": "Dark 2026",
     "oneDarkPro.bold": true,
     "oneDarkPro.vivid": true,

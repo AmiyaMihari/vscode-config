@@ -1,0 +1,9 @@
+// Atajos propios de VS Code
+[
+    {
+        // Ctrl+Alt+N = botón de play: ejecuta el archivo de Python en la terminal
+        "key": "ctrl+alt+n",
+        "command": "python.execInTerminal",
+        "when": "resourceLangId == python"
+    }
+]

@@ -60,6 +60,9 @@
     "terminal.integrated.commandsToSkipShell": [
         "python.execInTerminal"
     ],
+    // La extensión de Python corre el archivo ella sola, sin "Python Environments"
+    // (esa le ponía doble comillas a rutas con espacios y Ctrl+Alt+N fallaba)
+    "python.useEnvironmentsExtension": false,
     "workbench.colorTheme": "Dark 2026",
     "oneDarkPro.bold": true,
     "oneDarkPro.vivid": true,
